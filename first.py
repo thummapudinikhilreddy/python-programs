@@ -1,4 +1,5 @@
 print("HELLO FROM MAIN")
+print("HELLO FROM CONFLICT BRANCH")
 print("WORLD PYTHON")
 
 print("Adding method 1 to brach add1 method")
